@@ -1,0 +1,77 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+.secrets/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+dist-server/
+coverage/
+.turbo/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python and FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+backend.venv/
+backend/.venv/
+env/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local uploads, generated reports, and test artifacts
+uploads/
+artifacts/
+playwright-report/
+test-results/
+
+# Microsoft SQL Server database and backup files
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn
+*.bacpac
+*.dacpac
+*.sqlplan
+
+# Logs and operating system files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor state
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
